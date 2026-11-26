@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Geovanna Andrade">
+  <title>Home | Geovanna Andrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="index.html">Geovanna Andrade</a>
+    <button class="btn-menu" id="btn-menu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="fundo-escuro" id="fundo"></div>
+  <nav class="lateral" id="lateral" aria-label="Menu principal">
+    <button class="fechar" id="fechar" aria-label="Fechar menu">&times;</button>
+    <ul>
+      <li><a href="index.html" class="atual">Home</a></li>
+      <li><a href="sobre.html">Sobre mim</a></li>
+      <li>
+        <button class="sub-titulo" id="btn-sub">Projetos &#9662;</button>
+        <ul class="submenu" id="submenu">
+          <li><a href="/js/projetos.html">Todos os projetos</a></li>
+          <li><a href="projetos.html#web">Páginas para Web</a></li>
+          <li><a href="projetos.html#sistemas">Sistemas</a></li>
+        </ul>
+      </li>
+      <li><a href="clientes.html">Clientes</a></li>
+      <li><a href="contatos.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h1>Olá, eu sou Geovanna Andrade</h1>
+    <p>Desenvolvedora em formação, criando páginas web e sistemas com HTML, CSS, JavaScript e banco de dados.</p>
+    <a class="botao" href="/js/projetos.html">Ver meus projetos</a>
+  </section>
+
+  <main>
+    <h2>O que você encontra aqui</h2>
+    <p>Use o ícone de menu no canto superior direito para navegar entre as páginas.</p>
+    <div class="cards">
+      <article class="card"><div class="corpo"><h3>Sobre mim</h3><p>Minha trajetória e áreas de atuação.</p><a class="botao" href="sobre.html">Ver página</a></div></article>
+      <article class="card"><div class="corpo"><h3>Projetos</h3><p>Sites e sistemas que desenvolvi.</p><a class="botao" href="/js/projetos.html">Ver projetos</a></div></article>
+      <article class="card"><div class="corpo"><h3>Contato</h3><p>Vamos conversar sobre o seu projeto.</p><a class="botao" href="contatos.html">Falar comigo</a></div></article>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="redes">
+      <a href="https://wa.me/5513992091238" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.linkedin.com/in/geovanna-andrade-/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/geohandrade" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>&copy; 2026 Geovanna Andrade dos Santos. Todos os direitos reservados.</p>
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+</html>

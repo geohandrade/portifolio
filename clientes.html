@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Clientes atendidos por Geovanna Andrade">
+  <title>Clientes | Geovanna Andrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho com ícone de menu -->
+  <header class="topo">
+    <a class="logo" href="index.html">Geovanna Andrade</a>
+    <button class="btn-menu" id="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Janela lateral de navegação -->
+  <div class="fundo-escuro" id="fundo"></div>
+  <nav class="lateral" id="lateral" aria-label="Menu principal">
+    <button class="fechar" id="fechar" aria-label="Fechar menu">&times;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre mim</a></li>
+      <li>
+        <button class="sub-titulo" id="btn-sub" aria-expanded="false">Projetos &#9662;</button>
+        <ul class="submenu" id="submenu">
+          <li><a href="projetos.html">Todos os projetos</a></li>
+          <li><a href="projetos.html#web">Páginas para Web</a></li>
+          <li><a href="projetos.html#sistemas">Sistemas</a></li>
+        </ul>
+      </li>
+      <li><a href="clientes.html" class="atual">Clientes</a></li>
+      <li><a href="contatos.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Clientes</h1>
+    <p>Lista em ordem alfabética. Substitua pelos seus clientes ou projetos reais.</p>
+
+    <!-- Tabela de clientes -->
+    <div class="tabela-wrap">
+      <table>
+        <thead><tr><th>Cliente</th><th>Serviço</th><th>Ano</th></tr></thead>
+        <tbody>
+          <tr><td>Cliente Alfa</td><td>Site institucional</td><td>2025</td></tr>
+          <tr><td>Cliente Beta</td><td>Loja virtual</td><td>2025</td></tr>
+          <tr><td>Cliente Delta</td><td>Sistema de cadastro</td><td>2026</td></tr>
+          <tr><td>Cliente Gama</td><td>Landing page</td><td>2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Rodapé com redes sociais -->
+  <footer class="rodape">
+    <div class="redes">
+      <a href="https://wa.me/5513992091238" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.linkedin.com/in/geovanna-andrade-/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/geohandrade" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>&copy; 2026 Geovanna Andrade dos Santos. Todos os direitos reservados.</p>
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+</html>
